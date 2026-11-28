@@ -22,5 +22,5 @@ jobs:
       - uses: gradle/actions/setup-gradle@v6
       - name: Make Gradle wrapper executable
         run: chmod +x gradlew
-      - name: Compile
-        run: ./gradlew compileJava spotlessCheck --no-daemon
+      - name: Verify
+        run: ./gradlew test spotlessCheck --no-daemon

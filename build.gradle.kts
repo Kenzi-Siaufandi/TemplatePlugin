@@ -14,7 +14,10 @@ repositories {
 }
 
 dependencies {
-    compileOnly("io.papermc.paper:paper-api:26.3.build.+")
+    val paperApi = "io.papermc.paper:paper-api:26.3.build.200-stable"
+    compileOnly(paperApi)
+    testImplementation(paperApi)
+
     compileOnly("com.github.retrooper:packetevents-spigot:2.14.0")
     compileOnly("org.geysermc.floodgate:api:2.2.5-SNAPSHOT")
 
@@ -25,6 +28,13 @@ dependencies {
     implementation("org.xerial:sqlite-jdbc:3.54.1.0")
     implementation("redis.clients:jedis:8.1.0")
     implementation("com.zaxxer:HikariCP:7.1.0")
+
+    testImplementation(platform("org.junit:junit-bom:6.1.3"))
+    testImplementation("org.junit.jupiter:junit-jupiter")
+    testRuntimeOnly("org.junit.platform:junit-platform-launcher")
+    testImplementation("org.mockbukkit.mockbukkit:mockbukkit-v26.3:4.126.1")
+    testImplementation("io.github.revxrsal:lamp.brigadier:4.0.1")
+    testImplementation("com.tngtech.archunit:archunit-junit5:1.5.1")
 }
 
 java {
@@ -44,6 +54,24 @@ spotless {
 tasks.compileJava {
     options.encoding = "UTF-8"
     options.release = 25
+}
+
+tasks.withType<Test>().configureEach {
+    useJUnitPlatform()
+    addTestListener(object : TestListener {
+        override fun beforeSuite(suite: TestDescriptor) = Unit
+        override fun beforeTest(testDescriptor: TestDescriptor) = Unit
+        override fun afterTest(testDescriptor: TestDescriptor, result: TestResult) = Unit
+
+        override fun afterSuite(suite: TestDescriptor, result: TestResult) {
+            if (suite.parent == null && result.skippedTestCount > 0) {
+                throw GradleException(
+                    "${result.skippedTestCount} test(s) skipped or aborted. " +
+                        "Resolve unsupported mock APIs or unexpected skips instead of accepting coverage gaps."
+                )
+            }
+        }
+    })
 }
 
 tasks.processResources {
