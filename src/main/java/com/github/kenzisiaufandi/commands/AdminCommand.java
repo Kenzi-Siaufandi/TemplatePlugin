@@ -14,9 +14,6 @@ import revxrsal.commands.help.Help;
 public class AdminCommand {
     private static final int ENTRIES_PER_PAGE = 5;
 
-    /**
-     * Shows a page of commands available to the sender.
-     */
     @Subcommand("help")
     @Description("Show available commands")
     public void helpCommand(
