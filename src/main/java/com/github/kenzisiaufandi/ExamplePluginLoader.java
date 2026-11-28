@@ -10,12 +10,16 @@ import org.eclipse.aether.repository.RemoteRepository;
 public final class ExamplePluginLoader implements PluginLoader {
     @Override
     public void classloader(PluginClasspathBuilder classpathBuilder) {
-        MavenLibraryResolver lamp = new MavenLibraryResolver();
+        MavenLibraryResolver libraries = new MavenLibraryResolver();
 
-        lamp.addDependency(new Dependency(new DefaultArtifact("io.github.revxrsal:lamp.common:4.0.0"), null));
-        lamp.addDependency(new Dependency(new DefaultArtifact("io.github.revxrsal:lamp.bukkit:4.0.0"), null));
+        libraries.addDependency(new Dependency(new DefaultArtifact("io.github.revxrsal:lamp.common:4.0.1"), null));
+        libraries.addDependency(new Dependency(new DefaultArtifact("io.github.revxrsal:lamp.bukkit:4.0.1"), null));
+        libraries.addDependency(new Dependency(new DefaultArtifact("com.mysql:mysql-connector-j:26.10.0"), null));
+        libraries.addDependency(new Dependency(new DefaultArtifact("org.xerial:sqlite-jdbc:3.54.1.0"), null));
+        libraries.addDependency(new Dependency(new DefaultArtifact("redis.clients:jedis:8.1.0"), null));
+        libraries.addDependency(new Dependency(new DefaultArtifact("com.zaxxer:HikariCP:7.1.0"), null));
 
-        lamp.addRepository(new RemoteRepository.Builder(
+        libraries.addRepository(new RemoteRepository.Builder(
                 "central",
                 "default",
                 MavenLibraryResolver.MAVEN_CENTRAL_DEFAULT_MIRROR
@@ -23,6 +27,6 @@ public final class ExamplePluginLoader implements PluginLoader {
             .build()
         );
 
-        classpathBuilder.addLibrary(lamp);
+        classpathBuilder.addLibrary(libraries);
     }
 }
