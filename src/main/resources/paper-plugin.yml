@@ -1,8 +1,8 @@
-name: Example
+name: 'Example'
 version: '${version}'
 
-main: com.github.kenzisiaufandi.ExamplePlugin
-loader: com.github.kenzisiaufandi.ExamplePluginLoader
+main: com.github.kenzisiaufandi.example.ExamplePlugin
+loader: com.github.kenzisiaufandi.example.ExamplePluginLoader
 api-version: '26.3'
 load: POSTWORLD
 authors: [ Ken ]

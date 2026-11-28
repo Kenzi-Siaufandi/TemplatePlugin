@@ -1,4 +1,4 @@
-package com.github.kenzisiaufandi;
+package com.github.kenzisiaufandi.example;
 
 import io.papermc.paper.plugin.loader.PluginClasspathBuilder;
 import io.papermc.paper.plugin.loader.PluginLoader;

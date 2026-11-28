@@ -1,7 +1,7 @@
-package com.github.kenzisiaufandi;
+package com.github.kenzisiaufandi.example;
 
 import org.bukkit.plugin.java.JavaPlugin;
-import com.github.kenzisiaufandi.commands.AdminCommand;
+import com.github.kenzisiaufandi.example.commands.AdminCommand;
 import revxrsal.commands.Lamp;
 import revxrsal.commands.bukkit.BukkitLamp;
 import revxrsal.commands.bukkit.actor.BukkitCommandActor;

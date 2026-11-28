@@ -1,4 +1,4 @@
-package com.github.kenzisiaufandi.commands;
+package com.github.kenzisiaufandi.example.commands;
 
 import revxrsal.commands.annotation.Command;
 import revxrsal.commands.annotation.Default;

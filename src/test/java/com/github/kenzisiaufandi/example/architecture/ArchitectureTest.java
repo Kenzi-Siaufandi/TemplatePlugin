@@ -1,8 +1,8 @@
-package com.github.kenzisiaufandi.architecture;
+package com.github.kenzisiaufandi.example.architecture;
 
 import static com.tngtech.archunit.lang.syntax.ArchRuleDefinition.classes;
 import static com.tngtech.archunit.library.dependencies.SlicesRuleDefinition.slices;
-import com.github.kenzisiaufandi.ExamplePlugin;
+import com.github.kenzisiaufandi.example.ExamplePlugin;
 import com.tngtech.archunit.core.domain.AccessTarget.CodeUnitAccessTarget;
 import com.tngtech.archunit.core.domain.JavaClass;
 import com.tngtech.archunit.core.domain.JavaMember;

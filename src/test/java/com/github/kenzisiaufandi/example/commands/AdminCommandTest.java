@@ -1,4 +1,4 @@
-package com.github.kenzisiaufandi.commands;
+package com.github.kenzisiaufandi.example.commands;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertFalse;

@@ -39,7 +39,7 @@ The following is an example from another project, not a description of this temp
 
 ```markdown
 ## Project Map & Reference Docs
-Single-module Minecraft Paper plugin (`api-version: 26.2`, `paper-plugin.yml`, Java 25). Entry point: `Duels.onEnable()`.
+Single-module Minecraft Paper plugin (`api-version: 26.2`, `paper-plugin.yml`, Java 25). Entry point: `ExamplePlugin.onEnable()`.
 High-level flow: `TournamentManager` orchestrates tournaments; `TournamentMatchRunner` runs fights; `TournamentScoreboard` renders sidebars (FastBoard); commands use Lamp (`commands/`, auto-listed in help via `@CommandPlaceholder` in `commands/admin/DuelAdminCommand.java`).
 
 Read the relevant doc **before** modifying these subsystems:
