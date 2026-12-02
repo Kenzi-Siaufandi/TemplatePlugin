@@ -32,7 +32,7 @@ dependencies {
     testImplementation(platform("org.junit:junit-bom:6.1.3"))
     testImplementation("org.junit.jupiter:junit-jupiter")
     testRuntimeOnly("org.junit.platform:junit-platform-launcher")
-    testImplementation("org.mockbukkit.mockbukkit:mockbukkit-v26.3:4.126.1")
+    testImplementation("org.mockbukkit.mockbukkit:mockbukkit-v26.3:4.129.0")
     testImplementation("io.github.revxrsal:lamp.brigadier:4.0.1")
     testImplementation("com.tngtech.archunit:archunit-junit5:1.5.1")
 }
