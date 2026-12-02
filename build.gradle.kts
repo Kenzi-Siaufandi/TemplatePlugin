@@ -14,7 +14,7 @@ repositories {
 }
 
 dependencies {
-    val paperApi = "io.papermc.paper:paper-api:26.3.build.200-stable"
+    val paperApi = "io.papermc.paper:paper-api:26.3.build.270-stable"
     compileOnly(paperApi)
     testImplementation(paperApi)
 
