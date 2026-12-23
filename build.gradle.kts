@@ -25,7 +25,7 @@ dependencies {
     implementation("io.github.revxrsal:lamp.bukkit:4.0.1")
 
     implementation("com.mysql:mysql-connector-j:26.10.0")
-    implementation("org.xerial:sqlite-jdbc:3.54.1.0")
+    implementation("org.xerial:sqlite-jdbc:3.55.0.0")
     implementation("redis.clients:jedis:8.1.0")
     implementation("com.zaxxer:HikariCP:7.1.0")
 
